@@ -1,1 +1,1 @@
-Welcome to the play.edmentum.com wiki!
+[Search Engine](https://cse.google.com/cse?cx=14e0e3bd1d496474a)
